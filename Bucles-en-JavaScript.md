@@ -108,6 +108,8 @@ while (contador < miLista.length) {
 
 Los bucles se utilizan cuando necesitamos repetir una acción varias veces, como recorrer arrays, procesar datos, generar listas o automatizar tareas repetitivas.
 
+En aplicaciones reales, los bucles se usan para mostrar productos, recorrer usuarios, validar formularios o procesar datos recibidos desde una API.
+
 ### Buenas prácticas
 - Evitar bucles infinitos.
 - Usar nombres de variables claros.
@@ -120,8 +122,8 @@ Los bucles se utilizan cuando necesitamos repetir una acción varias veces, como
 - Usar el tipo de bucle incorrecto.
 - Generar bucles infinitos sin querer.
 
-## Imagen útil
+## Imagen útil: flujo de un bucle
 
-![Diagrama de flujo de un bucle for en JavaScript](diagrama-bucle-for-javascript.png)
+<img width="1024" height="1536" alt="diagrama-bucle-for-javascript" src="https://github.com/user-attachments/assets/4cbb7332-fee2-4ac8-b35d-be84f8db642c" />
 
 Esta imagen muestra cómo funciona el flujo de un bucle, ayudando a entender visualmente cómo se repite una acción hasta que se cumple una condición.
