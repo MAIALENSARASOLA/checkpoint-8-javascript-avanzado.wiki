@@ -97,6 +97,7 @@ En aplicaciones reales, se usa constantemente para mejorar la claridad del códi
 
 ## Imagen útil
 
-![Flujo de async y await en JavaScript](async-await.png)
+<img width="1536" height="1024" alt="async-await" src="https://github.com/user-attachments/assets/5b5737ea-adad-4310-89c7-1d0b7a13094e" />
+
 
 Esta imagen muestra cómo una función espera el resultado de una promesa antes de continuar, ayudando a entender visualmente el flujo de ejecución asíncrono.
