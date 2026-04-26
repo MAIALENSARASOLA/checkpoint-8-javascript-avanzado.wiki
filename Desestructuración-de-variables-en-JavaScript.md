@@ -11,7 +11,6 @@ Este concepto es muy utilizado en el desarrollo moderno porque hace que el códi
 La desestructuración funciona creando variables a partir de la estructura de un array o un objeto. En los arrays, JavaScript asigna los valores según la posición. En los objetos, asigna los valores según el nombre de la propiedad.
 
 Esto se usa mucho en aplicaciones reales cuando recibimos datos de una API y necesitamos quedarnos solo con una parte de la información.
-<img width="1536" height="1024" alt="destructuring-javascript" src="https://github.com/user-attachments/assets/6243d78d-913a-44dc-b150-c4660064dd3c" />
 
 Internamente, la desestructuración no modifica el array u objeto original, sino que crea nuevas variables con los valores extraídos. Esto permite trabajar con los datos sin alterar la fuente original.
 
