@@ -141,6 +141,6 @@ La diferencia principal está en el uso: spread expande datos y rest los agrupa.
 
 ## Imagen útil
 
-![Esquema del operador spread en JavaScript](spread-operator-javascript.png)
+<img width="1536" height="1024" alt="spread-operator-javascript" src="https://github.com/user-attachments/assets/c5ad75e2-0a82-4bd6-80de-8a95c2ae1f84" />
 
 Esta imagen muestra cómo el operador spread permite copiar, combinar y expandir arrays u objetos, ayudando a entender visualmente cómo se distribuyen los valores dentro de nuevas estructuras.
