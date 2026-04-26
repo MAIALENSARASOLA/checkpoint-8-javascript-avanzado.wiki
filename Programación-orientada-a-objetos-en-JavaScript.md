@@ -96,6 +96,6 @@ También es útil cuando el proyecto empieza a crecer, porque permite dividir el
 
 ## Imagen útil
 
-![Esquema de programación orientada a objetos en JavaScript](poo-javascript.png)
+<img width="1536" height="1024" alt="poo-javascript" src="https://github.com/user-attachments/assets/362ee041-9549-4ba2-b318-a52448962e60" />
 
 Esta imagen muestra la relación entre una clase, un objeto, sus propiedades y sus métodos, ayudando a entender visualmente cómo se organiza la programación orientada a objetos.
