@@ -82,6 +82,6 @@ Esto se usa constantemente en aplicaciones reales cuando trabajamos con respuest
 
 ## Imagen útil
 
-![Esquema de desestructuración en JavaScript](destructuring-javascript.png)
+<img width="1536" height="1024" alt="destructuring-javascript" src="https://github.com/user-attachments/assets/49e44fe4-2936-46d8-a6bc-bbae3e6b5c0c" />
 
 Esta imagen muestra cómo se extraen valores de un array u objeto, ayudando a entender visualmente cómo funciona la desestructuración.
