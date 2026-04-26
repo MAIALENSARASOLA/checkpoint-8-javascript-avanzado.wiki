@@ -94,7 +94,7 @@ En aplicaciones reales, son fundamentales para manejar correctamente el flujo de
 
 ## Imagen útil
 
-![Flujo de una promesa en JavaScript](promesas-javascript.png)
+<img width="1536" height="1024" alt="promesas-javascript" src="https://github.com/user-attachments/assets/c1f335f9-e8b4-47ad-ae34-c1af0216bfde" />
 
 Esta imagen muestra cómo una promesa pasa de estado pendiente a resuelta o rechazada, ayudando a entender visualmente el flujo de una operación asíncrona.
 
