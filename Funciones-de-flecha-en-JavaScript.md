@@ -95,6 +95,6 @@ En aplicaciones reales, se usan constantemente en código moderno, ya que hacen 
 
 ## Imagen útil
 
-![Comparación función tradicional vs función de flecha](arrow-functions.png)
+<img width="1536" height="1024" alt="arrow-functions" src="https://github.com/user-attachments/assets/29b54858-6267-4839-ae14-d5c7f950523e" />
 
 Esta imagen muestra la diferencia entre una función tradicional y una función de flecha, ayudando a entender visualmente su sintaxis y uso.
