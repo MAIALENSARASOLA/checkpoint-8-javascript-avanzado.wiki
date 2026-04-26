@@ -83,7 +83,7 @@ El hoisting es el comportamiento por el cual JavaScript eleva las declaraciones 
 
 ## Imagen útil
 
-![Tabla visual de diferencias entre const, let y var](tabla-const-let-var.png)
+<img width="1536" height="1024" alt="tabla-const-let-var" src="https://github.com/user-attachments/assets/1d462388-1d1e-48f5-9a59-2d32bdbbc566" />
 
 Esta imagen muestra las diferencias principales entre const, let y var, ayudando a entender visualmente su comportamiento en cuanto a alcance, reasignación y hoisting.
 
